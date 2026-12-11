@@ -2,8 +2,8 @@ class Tex2img < Formula
   desc "Compile TeX file to various formats of image"
   homepage "https://tex2img.tech/"
 
-  url "https://github.com/doraTeX/TeX2img/releases/download/v.3.0.3/tex2imgcMac3.0.3.zip"
-  sha256 "e9caa54d6dbf03738ed14d3e17966f73e4fec15ebbaecc03cbd7cdfd09b215b6"
+  url "https://github.com/doraTeX/TeX2img/releases/download/v.4.0.0/tex2imgcMac4.0.0.zip"
+  sha256 "a50ecb0613cea9d06b2914814825899de43bc96a0a8f2b863949893b1df6b4ab"
   license "GPL-2.0-or-later"
 
   depends_on "ghostscript"
