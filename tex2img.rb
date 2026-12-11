@@ -41,9 +41,15 @@ class Tex2img < Formula
       Add your TeX distribution's binary directory to PATH. For MacTeX:
         export PATH="/Library/TeX/texbin:$PATH"
 
-      The defaults require platex, dvipdfmx and epstopdf. Use --latex and
-      --dvidriver to select other TeX tools. Ghostscript, pdftops and mudraw
-      are provided by this formula's Homebrew dependencies.
+      The default LaTeX compiler is pdflatex; epstopdf is also needed, and
+      dvipdfmx when a compiler makes DVI files. Choose another compiler with
+      --latex, a directive at the top of the source ("% LaTeX compiler: uplatex"),
+      or the environment variable TEX2IMG_LATEX (TEX2IMG_DVIDRIVER for the DVI
+      driver). To compile with platex as in 4.0 and earlier, add to your
+      shell profile:
+        export TEX2IMG_LATEX=platex
+      See "tex2img --help" for the order in which they apply. Ghostscript,
+      pdftops and mudraw are provided by this formula's Homebrew dependencies.
     MSG
   end
 
