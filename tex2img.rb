@@ -2,8 +2,8 @@ class Tex2img < Formula
   desc "Compile TeX file to various formats of image"
   homepage "https://tex2img.tech/"
 
-  url "https://github.com/doraTeX/TeX2img/releases/download/v.4.0.1/tex2imgcMac4.0.1.zip"
-  sha256 "dface1329edfb49e583412f58b206bf7c34102ec0c1fccacac7941117c38a039"
+  url "https://github.com/doraTeX/TeX2img/releases/download/v.4.0.2/tex2imgcMac4.0.2.zip"
+  sha256 "4613b0382578b34bfdd3ba777576343a7e88778b4c70c77433ab1e083cc58b86"
   license "GPL-2.0-or-later"
 
   depends_on "ghostscript"
@@ -50,6 +50,11 @@ class Tex2img < Formula
         export TEX2IMG_LATEX=platex
       See "tex2img --help" for the order in which they apply. Ghostscript,
       pdftops and mudraw are provided by this formula's Homebrew dependencies.
+
+      The default resolution level is 5 (the actual size). For bitmap images
+      with as many pixels as TeX2img 3.x and earlier made, add to your shell
+      profile:
+        export TEX2IMG_RESOLUTION=15
     MSG
   end
 
